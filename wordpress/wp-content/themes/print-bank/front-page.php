@@ -33,6 +33,21 @@
         </p>
     </section>
 
+    <section class="print-gallery">
+
+        <img class="gallery-image-1"
+            src="<?php echo esc_url(get_template_directory_uri() . '/assets/Image 1.jpg'); ?>"
+            alt="Printed packaging with blue typography">
+
+        <img class="gallery-image-2"
+            src="<?php echo esc_url(get_template_directory_uri() . '/assets/Image 2.jpg'); ?>"
+            alt="Green and burgundy printed business cards">
+
+        <img class="gallery-image-3"
+            src="<?php echo esc_url(get_template_directory_uri() . '/assets/Image 3.jpg'); ?>"
+            alt="Printed floral greeting card">
+
+    </section>
 </main>
 
 <?php get_footer(); ?>
