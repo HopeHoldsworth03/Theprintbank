@@ -5,14 +5,18 @@ Description: A custom WordPress theme for The Print Bank.
 Version: 1.0
 */
 
+/* Custom font */
 @font-face {
-    font-family: 'Degular Display';
-    src: url('assets/DMSans-Regular.ttf');
+    font-family: 'DM Sans';
+    src: url('assets/DMSans-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
 }
 
+/* Global styling */
 body {
     margin: 0;
-    
+    background-color: #ffffff;
 }
 
 /* Hero banner */
@@ -26,6 +30,7 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
+    position: relative;
 }
 
 /* Hero logo */
@@ -35,7 +40,7 @@ body {
     height: auto;
 }
 
-
+/* Hero navigation */
 .hero-nav {
     position: absolute;
     top: 17.07px;
@@ -46,7 +51,7 @@ body {
 }
 
 .hero-nav a {
-    font-family: 'Degular Display', sans-serif;
+    font-family: 'DM Sans', sans-serif;
     font-size: 24px;
     color: #ffffff;
     letter-spacing: 0;
@@ -54,10 +59,89 @@ body {
     line-height: normal;
 }
 
+/* About section */
+.about {
+    padding: clamp(40px, 7.97vw, 153px) 9.27% 0;
+    display: grid;
+    grid-template-columns: minmax(0, 381fr) minmax(0, 1089fr);
+    gap: 6.01%;
+    align-items: start;
+}
+
+.about h2 {
+    width: 100%;
+    margin: 0;
+    font-family: 'DM Sans', sans-serif;
+    font-size: clamp(28px, 2.04vw, 39.16px);
+    font-weight: 400;
+    color: #000000;
+    line-height: normal;
+    overflow-wrap: anywhere;
+}
+
+.about-text {
+    width: 100%;
+    min-width: 0;
+}
+
+.about p {
+    margin: 0;
+    font-family: 'DM Sans', sans-serif;
+    font-size: clamp(18px, 1.25vw, 24px);
+    color: #000000;
+    line-height: normal;
+    overflow-wrap: anywhere;
+}
+
+.about p + p {
+    margin-top: 24px;
+}
+
+.services {
+    padding: 136px 20px 0;
+}
+
+.services p {
+    margin: 0;
+    font-family: 'DM Sans', sans-serif;
+    font-size: clamp(28px, calc(22.7px + 1.318vw), 48px);
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: 0;
+    color: #000000;
+}
+
+/* Tablet and smaller desktop styling */
+@media (max-width: 1200px) {
+
+    /* Hero logo */
+    .hero-logo {
+        max-width: 90%;
+    }
+
+    /* About section */
+    .about {
+        padding: 80px 5% 0;
+        gap: 40px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .about h2 {
+        width: 100%;
+        white-space: normal;
+    }
+
+    .about-text {
+        width: 100%;
+    }
+}
 
 /* Mobile styling */
 @media (max-width: 768px) {
-     .hero {
+
+    /* Hero banner */
+    .hero {
         width: 100%;
         aspect-ratio: 402/688;
         background-image: url("assets/Header Image Mobile.jpg");
@@ -69,12 +153,14 @@ body {
         align-items: center;
     }
 
+    /* Hero logo */
     .hero-logo {
         width: 362px;
         max-width: 100%;
         height: auto;
     }
 
+    /* Hero navigation */
     .hero-nav {
         position: absolute;
         top: 17.07px;
@@ -85,11 +171,51 @@ body {
     }
 
     .hero-nav a {
-        font-family: 'Degular Display', sans-serif;
+        font-family: 'DM Sans', sans-serif;
         font-size: 18px;
         color: #ffffff;
         letter-spacing: 0;
         text-decoration: none;
         line-height: normal;
+    }
+
+    /* About section */
+    .about {
+        padding: 40px 20px 0;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .about h2 {
+        width: 100%;
+        font-size: 28px;
+        line-height: normal;
+        white-space: normal;
+        font-family: 'DM Sans', sans-serif;
+    }
+
+    .about-text {
+        width: 100%;
+    }
+
+    .about p {
+        font-size: 20px;
+        line-height: normal;
+        font-family: 'DM Sans', sans-serif;
+    }
+
+    .about p + p {
+        margin-top: 18px;
+    }
+
+    /* Services section */
+    .services {
+        padding-left: 19px;
+        padding-right: 20px;
+    }
+
+    .services p {
+        font-size: 28px;
     }
 }

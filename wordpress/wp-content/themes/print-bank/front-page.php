@@ -13,6 +13,26 @@
              alt="The Print Bank">
 
     </section>
+
+    <section class="about">
+
+        <h2><?php echo esc_html(get_field('about_heading')); ?></h2>
+
+        <div class="about-text">
+            <?php echo wp_kses_post(get_field('about_text')); ?>
+        </div>
+
+    </section>
+    
+    <section class="services">
+        <p>
+            Business Cards // Flyers // Posters // Postcards // Gift Tags // Stickers // 
+            Letterheads // Notebooks // Planners // Greeting Cards // Banners // Bookmarks // 
+            Signs // Compliment Slips // Vouchers // Menus // Roller Banners // Folders // 
+            Exhibition Stands
+        </p>
+    </section>
+
 </main>
 
 <?php get_footer(); ?>
