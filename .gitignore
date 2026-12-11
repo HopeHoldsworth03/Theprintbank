@@ -5,17 +5,23 @@ Thumbs.db
 # WordPress installation
 /wordpress/*
 
-# Allow wp-content
-!/wordpress/wp-content/
+# Ignore WordPress content by default
 /wordpress/wp-content/*
 
 # Allow custom themes
 !/wordpress/wp-content/themes/
 /wordpress/wp-content/themes/*
 
-# Track our custom theme
+# Track our custom theme and everything inside it
 !/wordpress/wp-content/themes/print-bank/
+!/wordpress/wp-content/themes/print-bank/**
 
 # Environment and configuration files
 .env
 wp-config.php
+
+# Private database export
+/database.sql
+
+# WordPress uploads
+/wordpress/wp-content/uploads/
