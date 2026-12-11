@@ -148,6 +148,24 @@ main {
     grid-column: 5;
 }
 
+/* Footer */
+.site-footer {
+    padding: 120px 20px 20px;
+}
+
+.site-footer p {
+    margin: 0;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: 0;
+    color: #000000;
+}
+
+.footer-credit {
+    text-decoration: underline;
+}
 
 /* Tablet and smaller desktop styling */
 @media (max-width: 1200px) {
@@ -283,5 +301,14 @@ main {
 
     .services {
         order: 4;
+    }
+
+    /* Footer */
+    .site-footer {
+        padding: 120px 20px 20px;
+    }
+
+    .site-footer p {
+        font-size: 18px;
     }
 }

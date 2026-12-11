@@ -50,4 +50,8 @@
     </section>
 </main>
 
+<footer class="site-footer">
+    <p>Designed and Built by <span class="footer-credit">The Design Bank</span></p>
+</footer>
+
 <?php get_footer(); ?>
